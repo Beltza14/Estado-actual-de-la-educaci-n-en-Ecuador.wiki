@@ -1,4 +1,5 @@
-1. Introducción 
+**1. Introducción **
+
 El sistema educativo ecuatoriano, regido principalmente por la Constitución de la República del Ecuador y la Ley Orgánica de Educación Intercultural (LOEI), busca garantizar el derecho a una educación de calidad y calidez para todos. A lo largo de su historia, ha experimentado diversas reformas orientadas a ampliar la cobertura, mejorar la infraestructura y actualizar los enfoques pedagógicos.
 Actualmente, la educación en Ecuador se estructura en varios niveles:
 * Educación Inicial: Dirigida a niños de 0 a 5 años, con el objetivo de potenciar su desarrollo integral.
