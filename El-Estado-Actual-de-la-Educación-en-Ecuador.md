@@ -7,6 +7,7 @@ Actualmente, la educación en Ecuador se estructura en varios niveles:
 * Educación Superior: Impartida por universidades, escuelas politécnicas e institutos tecnológicos y pedagógicos, bajo la supervisión de la Secretaría de Educación Superior, Ciencia, Tecnología e Innovación (SENESCYT).
 * Educación para Personas con Escolaridad Inconclusa (EPA): Programas dirigidos a jóvenes y adultos que no finalizaron su educación regular.
 * Educación Especial e Inclusiva: Busca garantizar el acceso y permanencia en el sistema educativo de personas con necesidades educativas especiales.
+
 Los principales actores de este sistema son el Ministerio de Educación (MINEDUC), la SENESCYT, las instituciones educativas (públicas, fiscomisionales y particulares), los docentes, estudiantes y padres de familia, quienes en conjunto buscan cumplir con principios como la equidad, la inclusión, la interculturalidad y la calidad.
 <img width="799" height="533" alt="image" src="https://github.com/user-attachments/assets/14a0fad1-036a-4d8e-98f4-235fc01bf839" />
 
