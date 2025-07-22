@@ -1,4 +1,4 @@
-**1. Introducción **
+1. Introducción 
 
 El sistema educativo ecuatoriano, regido principalmente por la Constitución de la República del Ecuador y la Ley Orgánica de Educación Intercultural (LOEI), busca garantizar el derecho a una educación de calidad y calidez para todos. A lo largo de su historia, ha experimentado diversas reformas orientadas a ampliar la cobertura, mejorar la infraestructura y actualizar los enfoques pedagógicos.
 Actualmente, la educación en Ecuador se estructura en varios niveles:
@@ -11,5 +11,6 @@ Actualmente, la educación en Ecuador se estructura en varios niveles:
 
 Los principales actores de este sistema son el Ministerio de Educación (MINEDUC), la SENESCYT, las instituciones educativas (públicas, fiscomisionales y particulares), los docentes, estudiantes y padres de familia, quienes en conjunto buscan cumplir con principios como la equidad, la inclusión, la interculturalidad y la calidad.
 <img width="799" height="533" alt="image" src="https://github.com/user-attachments/assets/14a0fad1-036a-4d8e-98f4-235fc01bf839" />
+<img width="900" height="482" alt="image" src="https://github.com/user-attachments/assets/b47db67f-b751-476e-a7cc-6ffa9bce1053" />
 
 
