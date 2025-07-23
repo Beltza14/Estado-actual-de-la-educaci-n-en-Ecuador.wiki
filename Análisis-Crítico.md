@@ -12,7 +12,7 @@ También se debe considerar el escaso financiamiento educativo. A pesar de que l
 
 Por último, un reto transversal es la necesidad de fortalecer la participación de las familias y comunidades en los procesos educativos. La educación no puede ser entendida únicamente como responsabilidad del Estado, sino como un proceso colectivo que demanda corresponsabilidad social. La construcción de una educación pertinente, intercultural y democrática implica integrar las voces locales, reconocer la diversidad cultural y territorial, y promover modelos pedagógicos contextualizados.
 
-En conclusión, si bien Ecuador ha avanzado en términos legislativos y en el diseño de políticas educativas, los retos estructurales —como la desigualdad territorial, la precariedad en la formación docente, la deficiente infraestructura y el bajo financiamiento— continúan reproduciendo brechas educativas. Superarlos requiere un compromiso sostenido del Estado, la sociedad civil y los actores comunitarios, con una mirada integral, inclusiva y de largo plazo.
+En conclusión, si bien Ecuador ha avanzado en términos legislativos y en el diseño de políticas educativas, los retos estructurales _—como la desigualdad territorial, la precariedad en la formación docente, la deficiente infraestructura y el bajo financiamiento—_ continúan reproduciendo brechas educativas. Superarlos requiere un compromiso sostenido del Estado, la sociedad civil y los actores comunitarios, con una mirada integral, inclusiva y de largo plazo.
 
 <img width="475" height="315" alt="image" src="https://github.com/user-attachments/assets/01c6ed95-055f-4c52-acbe-444f18d35aaa" />
 <img width="800" height="445" alt="image" src="https://github.com/user-attachments/assets/b4b8306c-2256-4f9b-921c-ea38c5ac6cf4" />
